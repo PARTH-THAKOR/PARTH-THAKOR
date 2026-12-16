@@ -1,4 +1,4 @@
-<p><img src="./assets/hero.svg" width="100%" alt="PARTHSINH THAKOR. BACKEND ENGINEER. INTERESTS: DISTRIBUTED SYSTEMS, COMPUTER ARCHITECTURE AND OPERATING SYSTEMS." /></p>
+<p><img src="./assets/profile-terminal-fd7d4ece66e4.svg" width="100%" alt="PARTHSINH THAKOR. BACKEND ENGINEER. INTERESTS: DISTRIBUTED SYSTEMS, COMPUTER ARCHITECTURE AND OPERATING SYSTEMS." /></p>
 
 <p><img src="./assets/links-heading.svg" width="100%" alt="PROFESSIONAL PROFILES" /></p>
 
