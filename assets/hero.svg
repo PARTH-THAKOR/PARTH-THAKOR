@@ -1,12 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="470" viewBox="0 0 1200 470" role="img" aria-label="Parthsinh Thakor. Backend engineer. Built to work. Designed to scale.">
-<defs><pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".8" fill="#394044"/></pattern><linearGradient id="fade" x2="1" y2="1"><stop stop-color="#1f252a"/><stop offset="1" stop-color="#111518"/></linearGradient></defs>
-<rect width="1200" height="470" rx="10" fill="#111518"/><rect x="730" width="470" height="470" fill="url(#dots)" opacity=".6"/>
-<g font-family="Arial,Helvetica,sans-serif"><rect x="46" y="42" width="30" height="30" rx="7" fill="#f18e66"/><text x="61" y="63" text-anchor="middle" font-size="15" font-weight="700" fill="#111518">p.</text><text x="89" y="62" font-size="14" fill="#e4e7e8" letter-spacing="1">PARTHSINH THAKOR</text><text x="1150" y="61" text-anchor="end" fill="#859096" font-family="monospace" font-size="12">BACKEND ENGINEER / SYSTEMS BUILDER</text>
-<text x="44" y="174" font-size="68" font-weight="700" letter-spacing="-3" fill="#f5f1eb">Built to work.</text><text x="44" y="254" font-size="68" font-weight="700" letter-spacing="-3" fill="#f18e66">Designed to scale.</text>
-<text x="48" y="304" font-size="17" fill="#a7b0b5">Services, systems, and the details in between.</text>
-<path d="M48 369H1150" stroke="#333b40"/><circle cx="53" cy="413" r="4" fill="#f18e66"/><text x="68" y="418" fill="#abb5bb" font-size="12" letter-spacing="1.2">JAVA / C / C++ / PYTHON</text><text x="1150" y="418" text-anchor="end" fill="#abb5bb" font-size="13">paraglide.in ↗</text></g>
-<g stroke-width="1.3" stroke-linejoin="round"><path d="M897 111L1085 166L989 219L801 164Z" fill="#222a2e" stroke="#626f74"/><path d="M801 164V196L989 251V219Z" fill="#1a2125" stroke="#626f74"/><path d="M989 219L1085 166V198L989 251Z" fill="#171c20" stroke="#626f74"/>
-<path d="M801 216L989 271L1085 218V250L989 303L801 248Z" fill="url(#fade)" stroke="#49585e"/><path d="M801 268L989 323L1085 270V302L989 355L801 300Z" fill="url(#fade)" stroke="#49585e"/>
-<path d="M989 271V303M989 323V355" stroke="#49585e"/><path d="M815 230L865 245M815 282L865 297M815 178L865 193" stroke="#f18e66" stroke-width="3"/>
-<g fill="#f18e66" stroke="none"><circle cx="1060" cy="195" r="3"/><circle cx="1060" cy="247" r="3"/><circle cx="1060" cy="299" r="3"/></g></g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="660" viewBox="0 0 1200 660" role="img" aria-label="PARTHSINH THAKOR. BACKEND ENGINEER. INTERESTS: DISTRIBUTED SYSTEMS, COMPUTER ARCHITECTURE AND OPERATING SYSTEMS.">
+<defs>
+<pattern id="dots" width="30" height="30" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".8" fill="#55616a" /></pattern>
+<clipPath id="typing"><rect x="150" y="184" width="0" height="45"><animate attributeName="width" values="0;450;450;0;0" keyTimes="0;.18;.82;.9;1" dur="12s" repeatCount="indefinite" /></rect></clipPath>
+<path id="trace" d="M735 330H765Q785 330 785 310V200H840Q860 200 860 220V433Q860 455 882 455H1035" />
+</defs>
+<rect x=".5" y=".5" width="1199" height="659" rx="9" fill="#14191d" stroke="#343c41" stroke-width="1" />
+<rect x="1" y="1" width="1198" height="658" rx="9" fill="url(#dots)" opacity=".32" />
+<g transform="translate(-90 -80) scale(1.15)"><g font-family="monospace" font-size="21">
+<text x="145" y="215" fill="#f18e66">&gt;</text><text x="180" y="215" fill="#e7e7e0" clip-path="url(#typing)">PROFILE.INIT()</text>
+<text x="150" y="258" fill="#647984">{</text>
+<text x="172" y="295" fill="#aab9c2">"NAME": <tspan fill="#f18e66">"PARTHSINH THAKOR",</tspan></text>
+<text x="172" y="335" fill="#aab9c2">"ROLE": <tspan fill="#dfb49c">"BACKEND ENGINEER",</tspan></text>
+<text x="172" y="375" fill="#aab9c2">"INTERESTS": [</text>
+<text x="197" y="410" fill="#dfb49c">"DISTRIBUTED SYSTEMS",</text>
+<text x="197" y="443" fill="#dfb49c">"COMPUTER ARCHITECTURE",</text>
+<text x="197" y="476" fill="#dfb49c">"OPERATING SYSTEMS"</text>
+<text x="172" y="509" fill="#aab9c2">]</text><text x="150" y="530" fill="#647984">}</text>
+<rect x="182" y="540" width="13" height="4" fill="#f18e66"><animate attributeName="opacity" values="1;0;1" calcMode="discrete" dur="1.5s" repeatCount="indefinite" /></rect></g>
+<path d="M690 175V535" stroke="#2c383f" />
+<use href="#trace" fill="none" stroke="#59616a" stroke-width="1.3" />
+<circle r="4" fill="#f18e66"><animateMotion dur="7s" repeatCount="indefinite"><mpath href="#trace" /></animateMotion></circle>
+<g fill="none" stroke="#f18e66" transform="translate(870 337)">
+<rect x="-89" y="-89" width="178" height="178" rx="22" opacity=".2" stroke-dasharray="3 8"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="40s" repeatCount="indefinite" /></rect>
+<rect x="-63" y="-63" width="126" height="126" rx="16" opacity=".65"><animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="30s" repeatCount="indefinite" /></rect>
+<rect x="-36" y="-36" width="72" height="72" rx="12" fill="#302822" stroke="#e9a07b"><animate attributeName="opacity" values=".5;1;.5" dur="4s" repeatCount="indefinite" /></rect>
+<path d="M-12 -12L-23 0L-12 12M12 -12L23 0L12 12" stroke="#f1c1a6" stroke-width="2" />
+</g>
+<path d="M740 500H1000" stroke="#354148" /><path d="M740 500H790" stroke="#f18e66" stroke-width="2"><animateTransform attributeName="transform" type="translate" values="0 0;210 0;0 0" dur="6s" repeatCount="indefinite" /></path>
+</g></svg>

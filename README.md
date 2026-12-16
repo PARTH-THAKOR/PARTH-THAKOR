@@ -1,54 +1,21 @@
-<p align="center">
-  <img src="./assets/hero.svg" width="100%" alt="Parthsinh Thakor — Backend engineer. Built to work. Designed to scale." />
-</p>
+<p><img src="./assets/hero.svg" width="100%" alt="PARTHSINH THAKOR. BACKEND ENGINEER. INTERESTS: DISTRIBUTED SYSTEMS, COMPUTER ARCHITECTURE AND OPERATING SYSTEMS." /></p>
+
+<p><img src="./assets/links-heading.svg" width="100%" alt="PROFESSIONAL PROFILES" /></p>
+
+<p><a href="https://paraglide.in"><img src="./assets/link-portfolio.svg" width="33.333333%" alt="PORTFOLIO" /></a><a href="https://www.linkedin.com/in/parthsinh-thakor"><img src="./assets/link-linkedin.svg" width="33.333333%" alt="LINKEDIN" /></a><a href="https://www.cse.iitb.ac.in/~parthsinh"><img src="./assets/link-iitb.svg" width="33.333333%" alt="IIT BOMBAY" /></a></p>
+
+<p><img src="./assets/builds-heading.svg" width="100%" alt="HIGHLIGHTED BUILDS" /></p>
+
+<p><a href="https://github.com/PARTH-THAKOR/PRRIP"><img src="./assets/project-1.svg" width="50%" alt="PRRIP: CACHE PRIORITIES THAT ADAPT. EXPLORING PHASE-AWARE REPLACEMENT FOR A UNIFIED L2 CACHE." /></a><a href="https://github.com/QbitCloud/OpenCity"><img src="./assets/project-2.svg" width="50%" alt="OPENCITY: PUBLIC DATA. USEFUL QUESTIONS. A SURAT CITY DASHBOARD CONNECTING PUBLIC DATASETS WITH RTI REQUESTS." /></a></p>
+
+<p><a href="https://github.com/PARTH-THAKOR/Rollout.io"><img src="./assets/project-3.svg" width="50%" alt="ROLLOUT.IO: SHIP A FLAG. SKIP A REDEPLOY. RUNTIME CONFIGURATION, CONTROLLED ROLLOUTS, AND INSTANT ROLLBACK." /></a><a href="https://github.com/PARTH-THAKOR/ChatOFi"><img src="./assets/project-4.svg" width="50%" alt="CHATOFI: CONVERSATIONS, CONNECTED. A FLUTTER MESSAGING APPLICATION BUILT WITH FIREBASE." /></a></p>
+
+<p><a href="https://github.com/PARTH-THAKOR/KhetExpert"><img src="./assets/project-5.svg" width="50%" alt="KHETEXPERT: FROM QUESTIONS TO CROP CARE. CONNECTING FARMERS AND EXPERTS THROUGH A DIGITAL PLATFORM." /></a><a href="https://github.com/PARTH-THAKOR/Crop-Dashboard"><img src="./assets/project-6.svg" width="50%" alt="CROP-DASHBOARD: SEE WHAT THE SEASON REVEALS. EXPLORING CROP PERFORMANCE AND PROFITABILITY THROUGH DATA." /></a></p>
+
+<p><img src="./assets/toolkit-heading.svg" width="100%" alt="TOOLKIT &amp; SKILLS" /></p>
+
+<p><img src="./assets/skills.svg" width="100%" alt="SKILLS, LANGUAGES: JAVA, C, C++, PYTHON, KOTLIN, DART. BACKEND: SPRING BOOT, REST APIS, MICROSERVICES, RABBITMQ, MESSAGE QUEUES. DATABASES &amp; CACHING: MYSQL, MONGODB, FIREBASE, REDIS. CLOUD &amp; DEVOPS: DOCKER, NGINX, AWS, GOOGLE CLOUD. SYSTEMS &amp; PERFORMANCE: LINUX / UNIX, POSIX, CONCURRENCY, XV6, RISC-V, CHAMPSIM, SIMULATION, PERFORMANCE OPTIMIZATION. APPS &amp; WORKFLOW: FLUTTER, CROSS-PLATFORM DEVELOPMENT, GIT, GITHUB." /></p>
 
 <p align="center">
-  <a href="https://paraglide.in"><b>Portfolio ↗</b></a> &nbsp; / &nbsp;
-  <a href="https://www.linkedin.com/in/parthsinh-thakor"><b>LinkedIn ↗</b></a> &nbsp; / &nbsp;
-  <a href="https://github.com/PARTH-THAKOR?tab=repositories"><b>All repositories ↗</b></a>
-</p>
-
-### Hey, I'm Parth.
-
-I build backends and explore the systems underneath them — from **Java services and distributed architectures** to **concurrency, kernels, and memory performance**.
-
-I like following a request all the way down: through the service, into the OS, and closer to the hardware. That's where a lot of the interesting engineering happens.
-
-## Selected builds
-
-<p>
-  <a href="https://github.com/PARTH-THAKOR/Rollout.io"><img src="./assets/rollout.svg" width="49%" alt="Rollout.io — Feature flags, remote config, and controlled rollouts. Java, Spring Boot, Docker." /></a>
-  <a href="https://github.com/PARTH-THAKOR/Flask-Server-Simulation"><img src="./assets/server.svg" width="49%" alt="Concurrent HTTP Server — Sequential, thread-per-connection, and worker pools. C, POSIX sockets, pthreads." /></a>
-</p>
-<p>
-  <a href="https://github.com/PARTH-THAKOR/XV6-RISCV-Extensions"><img src="./assets/xv6.svg" width="49%" alt="Inside the kernel — xv6 extensions, system calls, and page-table inspection. C, xv6, RISC-V." /></a>
-  <a href="https://github.com/PARTH-THAKOR/Convolution-and-Matrix-Optimization"><img src="./assets/optimization.svg" width="49%" alt="Closer to the hardware — Convolution and matrix optimization. C++, AVX2, software prefetching." /></a>
-</p>
-
-**Also on the workbench:** [ChampSim experiments](https://github.com/PARTH-THAKOR/ChampSim-Cache-and-Prefetcher-Simulation) · [PRRIP](https://github.com/PARTH-THAKOR/PRRIP) · [HYPHEN](https://github.com/PARTH-THAKOR/HYPHEN)
-
-## My toolkit
-
-| | |
-| :--- | :--- |
-| **Write** | Java · C · C++ · Python |
-| **Build** | Spring Boot · REST APIs · Microservices · Message queues |
-| **Store & ship** | Redis · MongoDB · Firebase · Docker · AWS · GCP |
-| **Go deeper** | Linux / Unix · POSIX · xv6 · RISC-V · ChampSim |
-
-<details>
-<summary><b>A little extra — academics & beyond</b></summary>
-<br />
-
-- **IIT Bombay** — M.Tech in Computer Science & Engineering; Research Assistant.
-- **GATE CS** — All India Rank 342, top 0.16% nationally.
-- Beyond systems: [ChatOFi](https://github.com/PARTH-THAKOR/ChatOFi), [KhetExpert](https://github.com/PARTH-THAKOR/KhetExpert), and the [CS699 Software Lab](https://github.com/PARTH-THAKOR/CS699-Software-Lab).
-
-</details>
-
----
-
-<p align="center">
-  <sub>Think in systems. Build with intent.</sub><br />
-  <a href="https://paraglide.in"><b>paraglide.in ↗</b></a>
+  <a href="https://github.com/PARTH-THAKOR?tab=repositories"><img src="./assets/repositories-link.svg" width="100%" alt="EXPLORE ALL REPOSITORIES" /></a>
 </p>
